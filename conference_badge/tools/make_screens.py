@@ -22,8 +22,8 @@ ACCENT = (238, 76, 44)
 
 CARD = {
     "name": ("MATT", "LEON"),          # one line each, centred, as big as fits
-    "role": "Founding Engineer ML Systems/Performance",
-    "company": "Kernelize AI",
+    "role": "AI/ML Infrastructure & Performance",
+    "company": "InfraMatrix",
     "url": "leonematt.com",
     "qr": "HTTPS://LEONEMATT.COM",   # upper case keeps the QR small (alphanumeric mode)
 }
